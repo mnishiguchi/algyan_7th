@@ -60,6 +60,10 @@ This board is designed by **Designed by EAGLE 9.6.2**.
 
 ### <a name="S4-1">4-1. Parts set A(お手軽)</a>
 
+> 2026-11-29 更新：現在の調達先・調達状況・必要数は [Set A 購入リスト](../docs/set-a-shopping-list.md) を参照してください。下表は2022年当時のBOMとして残しています。下表の No. は印刷用パーツリストの①〜⑰とは異なり、個数欄には購入単位も含まれます。販売終了・在庫切れのリンクがあります。
+
+> 補足：U7 の型番は PCF8574N です（下表の型番欄の PCF8674N は誤記）。U4 は ESP32-DevKitC、U5・U6 は FRAM です。
+
 |No.|部品名|型番・値|個数|購入リスト|種類|オンライン販売URL|
 |:-:|:---:|:------:|:-:|:--------:|:----|:---------------|
 |4|ESP32-DevKitC-32E(4MB)||1|M-15673 1|U4|https://akizukidenshi.com/catalog/g/gM-15673/|
